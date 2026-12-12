@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "soso-mods": { "source": { "source": "github", "repo": "bsofianeprolw-coder/SOSO" } }
+  },
+  "enabledPlugins": { "master-prompt@soso-mods": true }
+}

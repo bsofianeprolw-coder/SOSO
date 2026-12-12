@@ -1,0 +1,5 @@
+{
+  "name": "soso-mods",
+  "owner": { "name": "SOSO" },
+  "plugins": [{ "name": "master-prompt", "source": "./plugins/master-prompt" }]
+}

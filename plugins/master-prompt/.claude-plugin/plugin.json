@@ -1,0 +1,14 @@
+{
+  "name": "master-prompt",
+  "version": "0.1.0",
+  "description": "Barre au-dessus de la saisie : bouton Master Prompt (réécriture en prompt d'expert par Haiku) et anneaux des limites 5 h / 7 j.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "timezone": {
+      "type": "string",
+      "title": "Fuseau horaire",
+      "description": "Fuseau IANA utilisé pour afficher l'heure de remise à zéro (ex. Europe/Paris).",
+      "default": "Europe/Paris"
+    }
+  }
+}
